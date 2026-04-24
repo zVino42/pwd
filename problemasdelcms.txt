@@ -1,0 +1,3 @@
+1- cuando creas una seccion el nombre de esa no puede tener espacios ya que puede tirar error o no se muestra en la pantalla
+2- otro error es cuando el tropico es demasiado largo el texto se queda cortado alguna parte del texto por que es muy largo
+3- cuando entrabas a la pagina por primera vez y borrabas la primera raiz sin tener nada creado, se te salia el cms y no podias crear nada
